@@ -1,0 +1,15 @@
+type SkeletonProps = {
+  className?: string
+}
+
+export function Skeleton({ className = '' }: SkeletonProps) {
+  return (
+    <div
+      aria-hidden="true"
+      className={[
+        'animate-pulse rounded-2xl bg-slate-200/80 dark:bg-slate-700/70',
+        className,
+      ].join(' ')}
+    />
+  )
+}
